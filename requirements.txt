@@ -1,0 +1,15 @@
+streamlit
+matplotlib
+pandas
+inference-sdk
+opencv-python-headless
+streamlit
+easyocr
+prophet
+openai
+folium
+streamlit-folium
+matplotlib
+pandas
+numpy
+inference-sdk
