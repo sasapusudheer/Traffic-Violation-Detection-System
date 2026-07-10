@@ -53,4 +53,4 @@ streamlit run app.py
 
 ## Author
 
-Sai Sudheer
+Sai Sudheer , Amrutha Varshini
